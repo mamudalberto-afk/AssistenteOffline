@@ -1,5 +1,4 @@
 name: Gerar APK Offline
-name: Gerar APK Offline
 
 on:
   push:
